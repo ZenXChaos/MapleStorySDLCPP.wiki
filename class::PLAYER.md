@@ -65,11 +65,16 @@ Handles everything directly related to the player. Movement, animation, life, et
 
 2. Load it's animations
 
-	//myName = anim-set variable
-	//row=2
-	//num_frames=9
-	//width=64
-	//height=64
+>myName = anim-set variable
+
+>row=2
+
+>num_frames=9
+
+>width=64
+
+>height=64
+
 	addAnimation(myName, 2, 9, 64, 64); // Add to PLAYER() constructor (class::PLAYER)
 
 Finally, add it to the state machine in `PLAYER::displayPlayer()`
