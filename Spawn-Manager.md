@@ -27,7 +27,7 @@ public members:
 
 `maxSpawn`: Maximum numbers of mobs that can be spawned at any given moment
 
-`mobList`: A list reference of all mobs that exist in the game.
+`MobList`: A list reference of all mobs that exist in the game.
 
 `spawned`: Vector of all spawned mobs (current)
 
