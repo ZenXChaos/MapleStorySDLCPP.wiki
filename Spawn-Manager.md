@@ -3,6 +3,7 @@
 `SpawnManager.h // SpawnManager.cpp` : Spawn Manager handles the spawning of Mobs.
 
 private members:
+
 	Uint32 lastSpawn = 0;
 	Uint32 lastSpawnIndex = 0;
 	size_t SpawnEvery = 3;
@@ -12,6 +13,7 @@ private members:
 	size_t maxSpawn = 3;
 
 public members:
+
 	std::map<std::string, Entity>* MobList;
 	std::vector<Entity> spawned;
 
