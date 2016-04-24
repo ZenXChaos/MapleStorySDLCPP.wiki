@@ -1,6 +1,6 @@
 #### Spawn Manager
 
-`spawn.h // spawn.cpp` : Spawn Manager handles the spawning of Mobs.
+`SpawnManager.h // SpawnManager.cpp` : Spawn Manager handles the spawning of Mobs.
 
 private members:
 	Uint32 lastSpawn = 0;
