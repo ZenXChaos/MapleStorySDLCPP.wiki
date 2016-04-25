@@ -12,6 +12,6 @@ Check out the other Wiki pages for documentation.
 
 [Follow @UberSnipDev on Twitter](https://twitter.com/ubersnipdev/)
 
-[Like UberSnip Developers on Facebook](https://facebook.com/ubersnipdev/)
+[Follow @MontrayDavis on Twitter (Contributor)](https://twitter.com/montraydavis)
 
-(More documentation coming soon!)
+[Like UberSnip Developers on Facebook](https://facebook.com/ubersnipdev/)
