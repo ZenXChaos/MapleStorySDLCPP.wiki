@@ -49,7 +49,7 @@ public members:
 
 `xfactor`: Offset sprite X Pos.
 
-`float getDelta': Animation delta getter.
+`float getDelta`: Animation delta getter.
 
 `float percentDone`: Animation % complete getter.
 
