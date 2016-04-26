@@ -2,20 +2,22 @@
 
 `Entity.h // Entity.cpp` : Entity - Any living object in the game. Player, Mob, NPC, etc.
 
-private members:
+protected members:
 
 	SDL_Rect pos;
 	SDL_RendererFlip FaceDirection = SDL_FLIP_NONE;
-	EntityState State;
 
 	int walkSpeed = 0;
 	int maxWalkSpeed = 1;
 	int walkSpeedAccel = 1;
 	int minRoamTransit = 100;
 
+	float recoveryIndex = 0;
+
 	bool usesAccel;
 	bool roaming = false;
 	bool chasing = false;
+	bool attacking = false;
 
 	SDL_Rect nextTransitLocation = { 0,0,0,0 };
 	Uint32 roamDelayIndex = 0;
@@ -23,6 +25,7 @@ private members:
 	Uint32 birth;
 
 	SDL_Rect* currFrameData = new SDL_Rect();
+	AnimatedSprite* currentAnimation;
 
 public members:
 
@@ -63,6 +66,8 @@ public members:
 
 `chasing`: Track whether entity is in Chase mode.
 
+`attacking`: Is the entity attacking?
+
 `nextTransitLocation`: Next location to roam to.
 
 `roamDelayIndex`: Helps keep track of time since last roamed.
@@ -72,6 +77,8 @@ public members:
 `birth`: Entity DOB.
 
 `currentFrameData`: Keep track of entity sprite frame data. Width, Height, Position.
+
+`currentAnimation`: Pointer to the current AnimatedSprite attached to the entity.
 
 `roamDelay`: In seconds, how long to wait before roaming.
 
