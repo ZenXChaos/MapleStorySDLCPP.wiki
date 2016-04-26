@@ -7,6 +7,10 @@ private members:
 	float current_frame = 0.0f;
 	float max_frames = 0.0f;
 	float delta = 0.0f;
+	float percentDone = 0.0f;
+
+	bool animFinished = false;
+
 	SDL_Renderer* renderer = nullptr;
 
 public members:
@@ -29,6 +33,10 @@ public members:
 
 `delta`: Speed per tick to play an animation.
 
+`percentDone`: % of animation complete.
+
+`animFinished`: Determines whether the current animation is finished playing, or the animation has just been reset.
+
 `renderer`: SDL_Renderer* to be displayed to.
 
 `flipType`: Determines whether to flip horizontal or not. Makes sure object is always facing the way requested.
@@ -40,6 +48,12 @@ public members:
 `yfactor`: Offset sprite Y Pos.
 
 `xfactor`: Offset sprite X Pos.
+
+`float getDelta': Animation delta getter.
+
+`float percentDone`: Animation % complete getter.
+
+`bool isFinishedPlaying`: Is animation finished? (getter)
 
 `void LoadTexture`: Loads the texture.
 
