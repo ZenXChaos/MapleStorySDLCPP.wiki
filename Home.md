@@ -10,6 +10,10 @@ We will go through building an MMORPG in pure C++ from the ground up.
 
 Check out the other Wiki pages for documentation.
 
+## Please note!
+
+The documentation, for a while, will probably be outdated from time to time. More features are being added then I have time to work on documentation, sorry!
+
 [Follow @UberSnipDev on Twitter](https://twitter.com/ubersnipdev/)
 
 [Follow @MontrayDavis on Twitter (Contributor)](https://twitter.com/montraydavis)
