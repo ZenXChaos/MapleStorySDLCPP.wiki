@@ -16,6 +16,8 @@ The documentation, for a while, will probably be outdated from time to time. Mor
 
 [Follow @UberSnipDev on Twitter](https://twitter.com/ubersnipdev/)
 
+[Follow me (@ZenXChaos) on Twitter](https://twitter.com/ZenXChaos/)
+
 [Follow @MontrayDavis on Twitter (Contributor)](https://twitter.com/montraydavis)
 
 [Like UberSnip Developers on Facebook](https://facebook.com/ubersnipdev/)
