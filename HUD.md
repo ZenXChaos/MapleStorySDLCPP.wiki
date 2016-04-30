@@ -62,9 +62,9 @@ public members:
 
 ---
 
-##### HUD_RelativePanel
+##### HUD_FlowPanel
 
-A relative panel that displays all attached HUDObjects. Flow based layout.
+A flow panel that displays all attached HUDObjects. Relative based layout.
 
 private members:
 
