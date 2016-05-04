@@ -162,7 +162,7 @@ Displaying a grid with two columns and one row.
 
 The example above would result in the following:
 
-![HUDExample](https://raw.githubusercontent.com/ZenXChaos/MapleStorySDLCPP/master/screenshots/ss_stillHUD.png)
+![HUDExample](https://raw.githubusercontent.com/ZenXChaos/MapleStorySDLCPP/master/screenshots/sshud_button.gif)
 
 See the "1" & "2" sprites? :)
 
